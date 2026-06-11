@@ -108,13 +108,6 @@ Non-parametric classifiers (SVM, RF) outperformed parametric and unsupervised me
 
 ---
 
-## Project Files
-
-* QGIS Project File (.qgz)
-* Map Output Image (PNG/JPG)
-
----
-
 ## Conclusion
 
 The project demonstrates that machine learning-based classification in QGIS is effective for LULC mapping. Among all methods, **SVM and Random Forest achieved the best performance**, making them suitable for real-world geospatial analysis tasks.
